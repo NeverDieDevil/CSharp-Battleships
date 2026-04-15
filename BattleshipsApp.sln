@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BattleshipsApp", "BattleshipsApp\BattleshipsApp.csproj", "{A5693555-43B4-466D-900A-B71CB44C9EFC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BattleshipsLibrary", "BattleshipsLibrary\BattleshipsLibrary.csproj", "{16C8C272-FCDA-4882-BD91-4C5AF1429CEF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5693555-43B4-466D-900A-B71CB44C9EFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5693555-43B4-466D-900A-B71CB44C9EFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5693555-43B4-466D-900A-B71CB44C9EFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5693555-43B4-466D-900A-B71CB44C9EFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16C8C272-FCDA-4882-BD91-4C5AF1429CEF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16C8C272-FCDA-4882-BD91-4C5AF1429CEF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16C8C272-FCDA-4882-BD91-4C5AF1429CEF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16C8C272-FCDA-4882-BD91-4C5AF1429CEF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
