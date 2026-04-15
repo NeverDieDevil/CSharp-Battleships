@@ -8,28 +8,36 @@
     "net9.0": []
   },
   "packageFolders": {
-    "/Users/neverdie/.nuget/packages/": {}
+    "C:\\Users\\micha\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/neverdie/RiderProjects/BattleshipsApp/BattleshipsLibrary/BattleshipsLibrary.csproj",
+      "projectUniqueName": "D:\\c_sharp\\CSharpMasterClass\\BattleshipsLite\\BattleshipsLibrary\\BattleshipsLibrary.csproj",
       "projectName": "BattleshipsLibrary",
-      "projectPath": "/Users/neverdie/RiderProjects/BattleshipsApp/BattleshipsLibrary/BattleshipsLibrary.csproj",
-      "packagesPath": "/Users/neverdie/.nuget/packages/",
-      "outputPath": "/Users/neverdie/RiderProjects/BattleshipsApp/BattleshipsLibrary/obj/",
+      "projectPath": "D:\\c_sharp\\CSharpMasterClass\\BattleshipsLite\\BattleshipsLibrary\\BattleshipsLibrary.csproj",
+      "packagesPath": "C:\\Users\\micha\\.nuget\\packages\\",
+      "outputPath": "D:\\c_sharp\\CSharpMasterClass\\BattleshipsLite\\BattleshipsLibrary\\obj\\",
       "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
       "configFilePaths": [
-        "/Users/neverdie/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\micha\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
       ],
       "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "projectReferences": {}
         }
@@ -44,10 +52,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.100"
+      "SdkAnalysisLevel": "10.0.200"
     },
     "frameworks": {
       "net9.0": {
+        "framework": "net9.0",
         "targetAlias": "net9.0",
         "imports": [
           "net461",
@@ -65,7 +74,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.102/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
